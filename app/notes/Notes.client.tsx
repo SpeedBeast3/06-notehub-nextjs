@@ -34,7 +34,7 @@ export default function NotesClient() {
         search: searchQuery,
       }),
     placeholderData: (previousData) => previousData,
-    refetchOnMount: false, // ТРЕБОВАНИЕ ЗАДАНИЯ: предотвращает дублирование запроса при монтировании
+    refetchOnMount: false,
   });
 
   const notes = data?.notes || [];
